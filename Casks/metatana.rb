@@ -1,6 +1,6 @@
 cask "metatana" do
-  version "3.4.0"
-  sha256 "509e7d233d7e3a58c8372cfb054ac4f5f82f60433f695ac8f73c138c7e1f8916"
+  version "3.5.0"
+  sha256 "e84351ebba2c622aa8a6d4b2bfdf8f8bb640d8ec16ec15f96b458e7b26d30fbc"
 
   url "https://updates.metatana.com/stable/v#{version}/MetaTana-#{version}-mac-arm64.dmg"
   name "MetaTana"
